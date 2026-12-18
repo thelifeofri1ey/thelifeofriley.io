@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Building a Zero-Dependency Static Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1><a href="index.html">My Blog</a></h1>
+    <nav>
+      <a href="index.html">&larr; Back to Posts</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="post-content">
+      <header class="post-header">
+        <time datetime="2026-12-18">Dec 18, 2026</time>
+        <h1>Building a Zero-Dependency Static Blog</h1>
+      </header>
+
+      <p>Static HTML and CSS require zero maintenance, load instantaneously, and never break due to outdated dependencies.</p>
+
+      <h2>Why Keep It Simple?</h2>
+      <p>By constraining line length and using system fonts, your writing remains readable on any screen size without external stylesheets or scripts.</p>
+
+      <pre><code>/* Example code block */
+body {
+  max-width: 65ch;
+  margin: 0 auto;
+}</code></pre>
+    </article>
+  </main>
+
+  <footer>
+    <p><a href="index.html">&larr; All Posts</a></p>
+  </footer>
+</body>
+</html>
